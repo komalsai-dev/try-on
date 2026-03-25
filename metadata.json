@@ -1,0 +1,7 @@
+{
+  "name": "StyleGenie AI Try-On",
+  "description": "Virtual wardrobe try-on experience using Generative AI. Select an item, snap a photo, and see yourself wearing it realistically.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
